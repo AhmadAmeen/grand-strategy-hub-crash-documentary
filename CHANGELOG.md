@@ -1,2 +1,3 @@
 # Changelog
 - 2026-12-29: Scripts revised after Claude verification. Factual errors fixed against primary sources (NTSB/FAA/Spanish reports), expansion padding rewritten as event beats, standalone chapters cleaned (teases in anthology bridge clips), text callouts 80 to 150, image manifest added (section 11), 7,468 spoken words.
+- 2026-12-29 pass 2: Claude re-verification fixes. Beats reordered in narrative order, ~1,300 repeat words merged/cut and replaced with sourced material (Pan Am evacuation, Fitch/JAL123, TWA first-hours search, Hudson cabin), standalone leaks removed, four rules reframed as four lessons, overclaims softened, 7,510 spoken words, 150 callouts.

@@ -18,4 +18,4 @@ Retention is the main goal, then watch hours.
 - crash-anthology-scripts-2026-12-29.md: full production scripts, cues, fact-and-licence sheet, 2-minute sample plan
 
 ## Status
-Scripts done (8,005 VO words, ~61.6 min, 69 image cues). Building 2-minute sample, heavy-text vs restrained-text, owner picks before full build. Chapter 1 QC gate before chapters 2-4.
+Scripts revised pass 2 after Claude re-verification (7,510 VO words, ~57.8 min spoken + bridges/cards/gaps to 60:00+, 150 text callouts, 69 image cues). Building 2-minute sample, heavy-text vs restrained-text, owner picks before full build. Chapter 1 QC gate before chapters 2-4.
