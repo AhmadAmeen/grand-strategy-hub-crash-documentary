@@ -6,3 +6,5 @@
 - 2026-12-29 sample built: A heavy-text and B restrained-text, 3:02 each, scratch TTS voice, licence sheet added. Sample mp4s shared in chat (too large for git).
 
 - Dec 29: Claude+SG old decision (B restrained, anthology first, private upload first), build prep complete, 104 verified images, licence manifest + pronunciation sheet added.
+
+- Dec 29: animatic 60:18 + Chapter 1 final-quality scratch render built; fact verification 20 confirmed, 3 corrected, 1 cut, script corrected before AY voiceover.
