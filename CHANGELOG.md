@@ -4,3 +4,5 @@
 - 2026-12-29 pass 3: Claude round-4 fixes. Tenerife controller line, seniority attribution, repeats/endings-in-middle cut in all chapters, Hudson cabin reordered and investigation beats merged, bridge reframed to lessons. Hour refilled with new sourced beats only (duty contact, exit confusion, disk lab, tank temperature tests, debris fields, ferry rescue). 7,743 spoken words incl. bridges, 151 callouts, standalone leaks clean.
 - 2026-12-29 pass 4 Chapter 1 lock (Claude round-5): merge 2B/2C, cut unverified smaller-aircraft and missing-family claims, add verified Pan Am exit-confirmation sequence, 6B before 6, Netherlands attribution reorder, name/verify Robina van Lanschot; -60 VO words, runtime est. 60:05-61:05.
 - 2026-12-29 sample built: A heavy-text and B restrained-text, 3:02 each, scratch TTS voice, licence sheet added. Sample mp4s shared in chat (too large for git).
+
+- Dec 29: Claude+SG old decision (B restrained, anthology first, private upload first), build prep complete, 104 verified images, licence manifest + pronunciation sheet added.
